@@ -1,0 +1,407 @@
+{
+  "tipos": {
+    "A": {
+      "perfil": "Advogado(a) de São Paulo"
+    },
+    "AE": {
+      "perfil": "Advogado(a)",
+      "Estado": "Fora de SP"
+    },
+    "S": {
+      "perfil": "Servidor(a)"
+    },
+    "E": {
+      "perfil": "Sr(a)"
+    },
+    "Q": {
+      "perfil": "Usuário não idenficado"
+    }
+  },
+  
+  "assuntos": {
+    "1": {
+      "titulo": "Pje - Indisponiblidade",
+      "resumo": "PJe - Indisponibilidade | Incidente via WhatsApp (Chat)",
+      "conteudo": " entrou em contato informando que está enfrentando dificuldades para acessar o sistema PJe, relatando que o mesmo aparenta estar fora do ar.",
+      "categoria": "Erro ou Falha (Alta)",
+      "item": "Pje ",
+      "resol": " foi orientado que se trata de uma indisponibilidade no sistema, mas que já está sendo verificado com a equipe técnica."
+      
+    },
+    "2": {
+      "titulo": "PJe - Configuração",
+      "resumo": "PJe - Configuração | Requisição de Serviço via WhatsApp (Chat) ",
+      "conteudo": " entra em contato e informa que não consegue acessar o Pje, apresenta mensagem de erro com o assinador PjeofficePro.\nSendo assim, o mesmo solicita orientações sobre a realização da configuração do certificado digital no PjeOfficePro",
+      "categoria": "Configuração",
+      "item": "Pje ",
+      "resol":"foi feito o acesso remoto e realizado a configuração do assinador PJeOfficePro, após procedimento o mesmo conseguiu acessar normalmente."
+    },
+    "3": {
+      "titulo": "PJe - Erro ao assinar",
+      "resumo": "PJe - Erro ao assinar | Incidente via WhatsApp (Chat)",
+      "conteudo": " informa que não está conseguindo assinar no PJe via PDPJ com seu certificado.\n\nOcorre no 1º grau e 2º grau\nOcorre somente 1º/2º grau.\n\nMensagem de erro:\n\nTestes em ligação:\n—Versão do PJeOffice: atualizada\n—Navegador utilizado:\n—Validado o certificado digital",
+      "categoria": "Erro ou Falha (Moderada)",
+      "item": "Pje ",
+      "resol":"foi feito o/a orientação/acesso remoto e realizado a instalação/configuração do assinador PJeOfficePro, após procedimento o mesmo conseguiu assinar normalmente."
+    },
+    "4": {
+      "titulo": "PJe - Questionamento",
+      "resumo": "PJe - Questionamento Técnico | Incidente via WhatsApp (Chat)",
+      "conteudo": " questiona sobre ocorrido, pois\n\nNavegador utilizado: Firefox e Google Chrome",
+      "categoria": "ques",
+      "item": "Pje ",
+      "resol": ""
+    },
+    "5": {
+      "titulo": "PJeOffice Pro - Instalação",
+      "resumo": " PJeOfficePro - Instalação | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " solicita orientação/acesso remoto para instalação do programa: PJeOfficePro\n\n",
+      "categoria": "ins",
+      "item": "Pje ",
+      "resol":"foi feito o/a orientação/acesso remoto e realizado a instalação do assinador PJeOfficePro. Testes realizados com sucesso."
+    },
+    "6": {
+      "titulo": "Computador - Não liga",
+      "resumo": "Computador - Não liga | Incidente via WhatsApp (Chat)",
+      "conteudo": " solicita a verificação do computador/notebook corporativo, pois máquina não está ligando.\n\n",
+      "categoria": "não",
+      "item": "Computador"
+    },
+    "7": {
+      "titulo": "Queda de ligação",
+      "resumo": "Queda de Ligação (chamada improdutiva)",
+      "conteudo": "Queda de Ligação (chamada improdutiva)",
+      "item": "Queda",
+      "categoria": "por"
+    },
+    "8": {
+      "titulo": "Cobrança de Evento",
+      "resumo": " Cobrança de Evento - XXXXXX - S. SUSTENT PJE-JT/Field | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": "Cobrança de Evento - XXXXXX - S. SUSTENT PJE-JT/Field",
+      "categoria": "por",
+      "item": "Cobrança",
+      "resol": "Cobrança de Evento - XXXXXX - S. SUSTENT PJE-JT/Field"
+    },
+    "9": {
+      "titulo": "Chamado de Audiência",
+      "resumo": "Audiência | Sessão | Conciliação | Incidente via WhatsApp (Chat)",
+      "conteudo": " informa que não está conseguindo acessar a aplicação Zoom, pois está apresentando problemas.\n\n",
+      "categoria": "erro",
+      "item": "Audiência | Sessão | ",
+      "resol": ""
+    },
+    "10": {
+      "titulo": "VPN - Instalação",
+      "resumo": "VPN - Instalação | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " solicita instalação do programa: VPN Global.\n\n",
+      "categoria": "ins",
+      "item": "VPN",
+      "resol":"foi feito o/a orientação/acesso remoto e realizado a instalação da VPN Global. Testes realizados com sucesso."
+    },
+    "11": {
+      "titulo": "Ramal - Não funciona",
+      "resumo": "Ramal - Não está recebendo chamadas | Incidente via WhatsApp (Chat)",
+      "conteudo": " solicita verificação do ramal:XXXX que não está funcionando para captura de chamados.\n\nTombo do telefone: \n\n",
+      "categoria": "Ramal não fun",
+      "item": "Ramal",
+      "resol":"Atribuir  SART para verificação"
+    },
+    "12": {
+      "titulo": "PJe - Acessar com login e senha",
+      "resumo": "PJe - Cadastro de Senha | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " solicita auxílio para acessar o PJE com usuário e senha.",
+      "categoria": "Configuração",
+      "item": "Pje ",
+      "resol":"Foi orientado acessar o PJe com ceritficado digital, clicar em PAINEL ANTIGO -> Configuração -> pessoa -> cadastro de senha.\nPJE - Permitir o acesso utilizando login e senha SIM e redefinir a mesma atendendo os quesitos solicitados"
+    },
+    "13": {
+      "titulo": "PJe - Consulta Andamento Processual",
+      "resumo": "PJe - Consulta Andamento Processual | Incidente via WhatsApp (Chat)",
+      "conteudo": " solicita auxílio para consultar sobre andamento processual a qual o(a) mesmo(a) é parte.\n\nN.º do processo: \n\n XXª - Vara trabalhista. ",
+      "categoria": "Questioname",
+      "item": "Pje ",
+      "resol":"Orientado(a) a verificar andamento processual com a XXª Vara Trabalhista através do número: "
+    },
+    "14": {
+      "titulo": "Balcão Virtual - Atendimento",
+      "resumo": "PJe - Atendimento Balcão Virtual | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " solicita auxílio para consultar sobre andamento processual a qual o(a) mesmo(a) é parte.\n\nN.º do processo: \n\n XXª - Vara trabalhista. ",
+      "categoria": "Atendimento via",
+      "item": "Pje ",
+      "resol":" Orientamos entrar em contato com o Balcão Virtual (Portal do TRT2 > Contato > Balcão Virtual) nas próximas 48 horas úteis, informar o número de chamado ao ser atendido pelo servidor da CIAO (Unidade de Apoio Operacional) para sanar sua dúvida/requisição/chamado. Caso não entre em contato nesse período, seu chamado será dado como resolvido pelos responsáveis."
+    },
+    "15": {
+      "titulo": "TrtCloud Drive - Sem Acesso",
+      "resumo": "TrtCloud Drive - Sem Acesso  | Incidente via WhatsApp (Chat)",
+      "conteudo": " solicita a verificação da máquina, pois não está aparecendo o Google Drive no seu computador.\n\n",
+      "categoria": "Sem Acesso",
+      "item": "TRTCloud - Drive (Serviço)",
+      "resol":" foi feito o acesso remoto e realizado o acesso no Google Drive. Após procedimento, o mesmo conseguiu acessar normalmente."
+    },
+    "16": {
+      "titulo": "SISCONDJ - Erro de procedimento",
+      "resumo": "SISCONDJ - Erro de procedimento | Incidente via WhatsApp (Chat)",
+      "conteudo": " solicita a verificação do sistema SISCONDJ, pois não consegue realizar o pagamento.\nImagens do ocorrido em anexo.\n\nN.º do processo: \n\n",
+      "categoria": "Erro ou Falha",
+      "item": "SISCONDJ (Serviço)",
+      "resol":"Orientado(a) a verificar andamento processual com a XXª Vara Trabalhista através do número: "
+    },
+    "17": {
+      "titulo": "PJe - Sem Acesso",
+      "resumo": "PJE - Sem acesso | Incidente via WhatsApp (Chat)",
+      "conteudo": " informa que não está conseguindo acessar o PJe via PDPJ utilizando o certificado digital.\nOcorre no 1º grau e 2º grau.\nOcorre somente 1º 2º grau.\n\nMensagem de erro:\n\nTestes em ligação:\n— Versão do PJeOffice: atualizado.\n— Navegador utilizado: Mozilla.\n— Validado certificado digital.\n\n",
+      "categoria": "Sem Acesso",
+      "item": "Pje (Serviço)",
+      "resol":" "
+    },
+    "18": {
+      "titulo": "Intranet - Sem acesso",
+      "resumo": "Senha Corporativa - Reset/Desbloqueio | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " informa que não está conseguindo acessar a Intranet.\n\nMensagem de erro:\n\nTestes em ligação:\n— Navegador utilizado: Mozilla.\n\n",
+      "categoria": "Reset/Desbloqueio Senha",
+      "item": "Senha Corporativa (Serviço)",
+      "resol":" "
+    },
+    "19": {
+      "titulo": "Impressora - Não Imprime",
+      "resumo": "Impressora - Não Imprime | Incidente via WhatsApp (Chat)",
+      "conteudo": " solicita a verificação da impressora, pois não está imprimindo.\n\nTombo da impressora:\n",
+      "categoria": "Não imprime",
+      "item": "Digitalização e "
+    },
+    "20": {
+      "titulo": "Malote Digital - Sem acesso",
+      "resumo": "Malote Digital - Sem acesso | Incidente via WhatsApp (Chat)",
+      "conteudo": " informa que não está conseguindo acessar o Malote Digital.\n\nMensagem de erro:\n\nTestes em ligação:\n— Navegador utilizado: Mozilla.\n\n",
+      "categoria": "Sem Acesso",
+      "item": "Malote Digital (Serviço)",
+      "resol":" "
+    },
+    "21": {
+      "titulo": "Mozilla Firefox - Instalação de Extensão",
+      "resumo": "Mozilla Firefox - Instalação de Extensão | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " solicita orientação/para instalação da extensão PJe+.\n\n",
+      "categoria": "Instalação",
+      "item": "Mozilla Firefox (Serviço)",
+      "resol":" "
+    },
+    "22": {
+      "titulo": "Ramal - Redirecionamento de ramal",
+      "resumo": "Ramal - Redirecionamento de ramal | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " entra em contato e solicita o redirecionamento do ramal XXXX para o telefone (XX)XXXX-XXXX/ramal:XXXX do(a) servidor(a) XXXXXXXXXX.\n\n",
+      "categoria": "Configuração/reconfiguração de encaminhamento de chamada",
+      "item": "Ramal",
+      "resol":" "
+    },
+    "23": {
+      "titulo": "SISCONDJ - Alteração de Usuário",
+      "resumo": "SISCONDJ - Alteração de Usuário | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " solicita alteração do e-mail para cadastro de conta bancária, pois o e-mail que consta está incorreto.\n\nO e-mail correto é:\n\n",
+      "categoria": "Alteração de Usuário",
+      "item": "SISCONDJ (Serviço)",
+      "resol":" "
+    },
+    "24": {
+      "titulo": "TrtCloud Gmail - Sem Acesso Codigo segurança",
+      "resumo": "TrtCloud Gmail - Sem Acesso Codigo segurança | Incidente via WhatsApp (Chat)",
+      "conteudo": "  entrou em contato informando que não consegue acessar o e-mail corporativo, pois não está recebendo o código de verificação em seu número: (xx)xxxxx-xxxx.\nE-mail: xxxxxxx@trt2.jus.br\n\nMensagem de erro:\n\n",
+      "categoria": "Sem Acesso",
+      "item": "TRTCloud - Gmail (Serviço)",
+      "resol":" "
+    },
+    "25": {
+      "titulo": "Computador - Lentidão",
+      "resumo": "Computador - Lentidão | Incidente via WhatsApp (Chat)",
+      "conteudo": " solicita a verificação do computador/notebook corporativo, pois está apresentando lentidão para abrir programas e acessar sites do tribunal.\n\n",
+      "categoria": "Lentidão",
+      "item": "Computador"
+    },
+    "26": {
+      "titulo": "PJe - Erro de procedimento",
+      "resumo": "PJe - Erro de procedimento | Incidente via WhatsApp (Chat)",
+      "conteudo": " informa que não está conseguindo adicionar o CEP: XXXXXX-XXX na carta precatória no PJe.\nN.º do processo: 10006041620255020703.\n\nMensagem de erro:\n\nTestes em ligação:\n— Navegador utilizado: Mozilla.\n\n",
+      "categoria": "Erro ou Falha (Moderada)",
+      "item": "Pje (Serviço)",
+      "resol":" "
+    },
+    "27": {
+      "titulo": "Windows 11 - atualização",
+      "resumo": "Windows 11 - atualização | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " solicita atualização do Windows 11 na máquina corporativa.\n\n",
+      "categoria": "Instalação",
+      "item": "Windows 11 (Serviço)",
+      "resol":" "
+    },
+    "28": {
+      "titulo": "Cadastros de dados bancarios - Sem acesso",
+      "resumo": "Cadastros de dados bancarios - Sem acesso | Incidente via WhatsApp (Chat)",
+      "conteudo": " informa que não está conseguindo acessar o cadastro de dados bancários do advogado.\n\nMensagem de erro:\n\nTestes em ligação:\n— Versão do PJeOffice: atualizado.\n— Navegador utilizado: Mozilla.\n— Validado certificado digital.\n\n",
+      "categoria": "Sem Acesso",
+      "item": "Cadastro de Dados Bancários de Advogados (Serviço)",
+      "resol":" "
+    },
+    "29": {
+      "titulo": "Acervo Digital - Erro Forbidden",
+      "resumo": "Acervo Digital - Erro Forbidden | Incidente via WhatsApp (Chat)",
+      "conteudo": " informa que não está conseguindo acessar o acervo digital.\n\nMensagem de erro: Erro 404 Forbidden.\n\nTestes em ligação:\n— Versão do PJeOffice: atualizado.\n— Navegador utilizado: Mozilla.\n— Validado certificado digital.\n\n",
+      "categoria": "Erro ou Falha",
+      "item": "Acervo Digital",
+      "resol":" "
+    },
+    "30": {
+      "titulo": "Autenticador TRT2 - Intranet - Reset",
+      "resumo": "Autenticador TRT2 - Intranet - Reset | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " entrou em contato solicitando o reset do autenticador TRT2 para acessar a Intranet, ao informar que trocou de celular e não possui mais o celular antigo.\nNecessita com urgência, ao precisar para acessar os sistemas do TRT2\n\n",
+      "categoria": "Reset/Desbloqueio Senha",
+      "item": "Autenticador TRT2 (Serviço)",
+      "resol":" "
+    },
+    "31": {
+      "titulo": "TrtCloud Gmail - Reset/Desbloqueio Senha",
+      "resumo": "TrtCloud Gmail - Reset/Desbloqueio Senha | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " entrou em contato solicitando o reset do autenticador da conta do E-mail corporativo, pois não possui mais acesso aos códigos. \n\n",
+      "categoria": "Reset/Desbloqueio Senha",
+      "item": "TRTCloud - Acesso à conta",
+      "resol":" "
+    },
+
+    "32": {
+      "titulo": "PJe - Dúvida ao Núcleo Pje",
+      "resumo": "PJE - Dúvida ao Núcleo Pje | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " informa que não está conseguindo acessar no PJe. \nOcorre no 1º grau e 2º grau.\nOcorre somente 1º 2º grau.\n\nMensagem de erro:\n\nTestes em ligação:\n— Versão do PJeOffice: atualizado.\n— Navegador utilizado: Mozilla.\n— Validado certificado digital.\n\n",
+      "categoria": "Dúvida ao Núcleo Pje",
+      "item": "Pje (Serviço)",
+      "resol":" "
+    },
+    "33": {
+      "titulo": "Intranet - Reset/Desbloqueio",
+      "resumo": "Senha Corporativa - Reset/Desbloqueio | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " solicita orientação para realizar o reset de senha da Intranet.\n\n",
+      "categoria": "Reset/Desbloqueio Senha",
+      "item": "Senha Corporativa (Serviço)"
+    },
+    "34": {
+      "titulo": "Corisco ChatJT - Instalação",
+      "resumo": "Corisco ChatJT - Instalação | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " solicita instalação do programa da extensão do Google Chrome: Corisco ChatJT.\nAtravés da intranet\n\n",
+      "categoria": "Instalação",
+      "item": "Google Chrome (Serviço)",
+      "resol": "Em contato com servidorx/magistradxfoi feito o acesso remoto e realizado a instalação da extensão Corisco ChatJT no Google Chrome."
+    },
+
+    "35": {
+      "titulo": "Sustentação Oral - 2º Grau (Serviço) - Reset/Desbloqueio Senha",
+      "resumo": "Sustentação Oral - 2º Grau (Serviço) - Reset/Desbloqueio Senha | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " informa que não está conseguindo acessar a Sustentação Oral 2º Grau e solicita o excluir o cadastro para poder cadastrar novamente.\n\nMensagem de erro:\nOAB em anexo.\n\n",
+      "categoria": "Reset/Desbloqueio Senha",
+      "item": "Sustentação Oral - 2º Grau (Serviço)",
+      "resol":" "
+    },
+
+    "36": {
+      "titulo": "Certificado Digital - Instalação",
+      "resumo": "Certificado Digital - Instalação | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " solicita instalação do certificado digital: ePass2003/SafeNet/SafeSign.\n\n",
+      "categoria": "Instalação",
+      "item": "Certificado Digital",
+      "resol":"foi feito o acesso remoto e realizado a instalação do certificado digital. Testes realizados com sucesso."
+    },
+
+    "37": {
+      "titulo": "Certificado Digital - Reset/Desbloqueio de Token",
+      "resumo": "Certificado Digital - Reset/Desbloqueio de Token | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " solicita o desbloqueio do certificado digital: ePass2003/SafeNet/SafeSign.\nAnexado o print da opção da internet > Conteúdo > Certificados;\n\n",
+      "categoria": "Configuração",
+      "item": "Certificado Digital",
+      "resol":"foi feito o acesso remoto e realizado a instalação do certificado digital. Testes realizados com sucesso."
+    },
+    "38": {
+      "titulo": "SISCONDJ - Sem Acesso",
+      "resumo": "SISCONDJ - Sem Acesso | Incidente via WhatsApp (Chat)",
+      "conteudo": " solicita a verificação do sistema SISCONDJ, pois não consegue acessar a tela para colocar a senha do certificado digital.\nImagens do ocorrido em anexo.\n\n",
+      "categoria": "Sem Acesso",
+      "item": "SISCONDJ (Serviço)",
+      "resol":""
+    },
+
+    "39": {
+      "titulo": "SISCONDJ - Erro ao abrir aplicativo",
+      "resumo": "SISCONDJ - Erro ao abrir aplicativo | Incidente via WhatsApp (Chat)",
+      "conteudo": " solicita a verificação do sistema SISCONDJ, pois não consegue abrir o aplicativo, ao digitar a senha do certificado solicita autenticação novamente.\nImagens do ocorrido em anexo.\nNovo certificado.\n\n",
+      "categoria": "Erro ou Falha",
+      "item": "SISCONDJ (Serviço)",
+      "resol":""
+    },
+
+    "40": {
+      "titulo": "PJe - Lentidão",
+      "resumo": "PJe - Lentidão | Incidente via WhatsApp (Chat)",
+      "conteudo": " entrou em contato informando que está enfrentando dificuldades para acessar o sistema PJe via PDPJ, relatando que o mesmo aparenta lentidão no momento que tentar acessar.",
+      "categoria": "Lentidão",
+      "item": "Pje ",
+      "resol": " "
+    },
+    
+    "41": {
+      "titulo": "Ponto Eletrônico (Serviço) - Erro ao registrar",
+      "resumo": "Ponto Eletrônico (Serviço) - Erro ao registrar | Incidente via WhatsApp (Chat)",
+      "conteudo": " entrou em contato informando que está enfrentando dificuldades para registrar o ponto eletrônico, relatando que ao clicar no botão nada acontece.\n Durante atendimento por ligação:\n - Navegador utilizado",
+      "categoria": "Erro ou Falha",
+      "item": "Ponto Eletrônico (Serviço)",
+      "resol": " "
+    },
+    
+    "42": {
+      "titulo": "Monitor - Solicitação de equipamento",
+      "resumo": "Monitor - Solicitação de equipamento | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " entrou em contato solicitando o monitor, para ser instalado na sala:\n",
+      "categoria": "Instalação",
+      "item": "Monitor",
+      "resol": " "
+    },
+    
+    "43": {
+      "titulo": "Computador - Solicitação de equipamento",
+      "resumo": "Computador - Solicitação de equipamento | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " entrou em contato solicitando o Computador, para ser instalado na sala:\n",
+      "categoria": "Instalação",
+      "item": "Computador",
+      "resol": " "
+    },
+    
+    "44": {
+      "titulo": "Notebook - Solicitação de equipamento",
+      "resumo": "Notebook - Solicitação de equipamento | Requisição de Serviço via WhatsApp (Chat)",
+      "conteudo": " entrou em contato solicitando o Computador, para ser instalado na sala:\n",
+      "categoria": "Instalação",
+      "item": "Notebook",
+      "resol": " "
+    },
+
+    "45": {
+      "titulo": "Monitor - Não liga",
+      "resumo": "Monitor - Não liga | Incidente via WhatsApp (Chat)",
+      "conteudo": " solicita a verificação do monitor, pois máquina não está ligando.\n\n",
+      "categoria": "não",
+      "item": "Monitor"
+    }
+
+  },
+
+  "modos": {
+    "presencial":{
+      "tituloModo": "Servidor(a) está presencial."
+    },
+    "teletrabalho":{
+      "tituloModo": "Servidor(a) está em teletrabalho."
+    }
+  },
+  "tipo_maquina": {
+    "Pessoal":{
+      "tituloMaquina": "Máquina Pessoal."
+    },
+    "Corporativa":{
+      "tituloMaquina": "Máquina Corporativa."
+    }
+  }
+}
